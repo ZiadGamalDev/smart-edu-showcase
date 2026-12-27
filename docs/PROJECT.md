@@ -26,8 +26,8 @@ Smart-Edu is an educational platform that automates the digitization of multiple
 
 ### Core Value Proposition
 
-- **Automation**: Converts large question-bank PDFs to structured database entries through a queued job
-- **Accuracy**: 99.61% extraction rate with intelligent pattern recognition
+- **Automation**: Converts large question-bank PDFs to structured database entries, with live import status
+- **Extraction coverage**: 99.61% (2,055 of 2,063 questions) from the deterministic parser on one real question bank
 - **Quality Assurance**: Automatic validation and flagging of ambiguous content
 
 ---

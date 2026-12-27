@@ -10,7 +10,7 @@ Aviation exam-prep platform. A deterministic PDF parser turns question-bank PDFs
 
 ## Overview
 
-Smart-Edu addresses a critical bottleneck in the e-learning industry: manual data entry. Educational institutions spend countless hours digitizing legacy exams. This platform automates the import with a deterministic Python parser (PyMuPDF plus pattern matching) behind a queued job. AI is a fallback layer, not the extraction engine.
+Smart-Edu addresses a critical bottleneck in the e-learning industry: manual data entry. Educational institutions spend countless hours digitizing legacy exams. This platform automates the import with a deterministic Python parser (PyMuPDF plus pattern matching). AI is a fallback layer, not the extraction engine.
 
 **Key result:** 2,055 of 2,063 questions extracted (99.61% extraction rate) from one real question-bank PDF. This figure comes from the deterministic parser; AI only fills a missing answer key and rescues questions the parser could not read.
 
@@ -41,7 +41,7 @@ Smart-Edu addresses a critical bottleneck in the e-learning industry: manual dat
 *   **Frontend:** React 19, Inertia.js, TypeScript
 *   **Infrastructure:** Nginx, Supervisor (database queue workers), Laravel Reverb (WebSockets), MySQL
 *   **Processing:** Python, PyMuPDF
-*   **AI (fallback and student feedback):** OpenAI API with Gemini fallback
+*   **AI (fallback and student feedback):** OpenAI or Gemini, set by configuration; OpenAI is the fallback when Gemini is primary
 
 ## Architecture & Documentation
 
